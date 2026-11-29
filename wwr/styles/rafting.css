@@ -227,15 +227,6 @@ h1 {
 
 /* CONTACT FORM */
 
-/* .contact-form {
-    max-width: 850px;
-    margin: 40px auto;
-    padding: 40px;
-    background-color: var(--accent2-color);
-    border: 1px solid #c5dce5;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-} */
 .contact-form form {
     max-width: 650px;
     margin: 0 auto;
