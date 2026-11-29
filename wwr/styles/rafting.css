@@ -30,6 +30,12 @@ footer {
     margin: 0 auto;
 }
 
+section {
+    padding: 40px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
 h1,
 h2,
 h3 {
@@ -235,6 +241,33 @@ footer {
 
 .socialmedia img {
     margin: 0 20px;
+}
+
+header,
+footer {
+    background-color: #023e8a;
+    color: #ffffff;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 15px;
+}
+
+nav a:hover {
+    background-color: #0077b6;
+    color: #ffffff;
+}
+
+.adventure-gallery figcaption {
+    background-color: #caf0f8;
+    color: #023047;
+}
+
+section {
+    color: #222222;
+    background-color: #ffffff;
 }
 
 @media screen and (max-width: 768px) {
