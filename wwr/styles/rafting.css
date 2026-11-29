@@ -24,16 +24,11 @@ body {
 
 header,
 main,
-section,
-footer {
-    width: 100%;
+footer,
+section .adventures,
+.history {
+    width: 1200px;
     margin: 0 auto;
-}
-
-section {
-    padding: 40px;
-    margin: 0 auto;
-    max-width: 1200px;
 }
 
 h1,
@@ -43,13 +38,14 @@ h3 {
     color: var(--primary-color);
 }
 
-nav,
+/* nav,
 p,
 section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
+article,
+{
+margin: 16px;
+padding: 8px;
+} */
 
 header {
     display: grid;
@@ -96,7 +92,7 @@ header nav a:hover {
 .hero {
     position: relative;
     height: 500px;
-    width: 100%;
+    width: auto;
     /* overflow: hidden; */
 }
 
@@ -153,19 +149,6 @@ h1 {
     margin: 0 0 8px 12px;
 }
 
-/* .hero article {
-    position: absolute;
-    bottom: 20px;
-    right: 20px;
-    width: 60%;
-    background-color: var(--accent2-color);
-} */
-
-/* .hero article img {
-    float: right;
-    width: 125px;
-    margin: 0 0 8px 12px;
-} */
 /* ------------------ Adventure section */
 .history {
     padding: 5px;
@@ -194,6 +177,8 @@ h1 {
 .adventures {
     padding: 40px;
     text-align: center;
+    background-color: #caf0f8;
+    background-color: var(--accent2-color);
 }
 
 .adventures h2 {
@@ -225,7 +210,8 @@ h1 {
 /* ---------- Sections and footer ---------- */
 section {
     background-color: var(--accent2-color);
-    border-radius: 6px;
+    border-radius: 1px;
+    padding: 15px 40px;
 }
 
 footer {
@@ -240,64 +226,5 @@ footer {
 }
 
 .socialmedia img {
-    margin: 0 20px;
-}
-
-header,
-footer {
-    background-color: #023e8a;
-    color: #ffffff;
-}
-
-nav a {
-    color: #ffffff;
-    text-decoration: none;
-    padding: 12px 15px;
-}
-
-nav a:hover {
-    background-color: #0077b6;
-    color: #ffffff;
-}
-
-.adventure-gallery figcaption {
-    background-color: #caf0f8;
-    color: #023047;
-}
-
-section {
-    color: #222222;
-    background-color: #ffffff;
-}
-
-@media screen and (max-width: 768px) {
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 20px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-    }
-
-    .history-content {
-        grid-template-columns: 1fr;
-    }
-
-    .adventure-gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media screen and (max-width: 480px) {
-    .adventure-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 20px;
-    }
+    margin: 0 2px;
 }
