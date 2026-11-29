@@ -177,7 +177,7 @@ h1 {
 .adventures {
     padding: 40px;
     text-align: center;
-    background-color: #caf0f8;
+    /* background-color: #caf0f8; */
     background-color: var(--accent2-color);
 }
 
