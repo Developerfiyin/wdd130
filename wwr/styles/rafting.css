@@ -266,7 +266,7 @@ h1 {
     display: block;
     width: 100%;
     padding: 14px;
-    border: 1px solid ac;
+    border: 1px solid var(--accent1-color);
     border-radius: 6px;
     background-color: var(--accent2-color);
     font-size: 15px;
@@ -344,7 +344,7 @@ iframe {
     position: static;
     width: 100%;
     background-color: var(--accent1-color);
-    color: white;
+    color: var(--accent2-color);
     padding: 35px 20px;
     text-align: center;
     font-size: 36px;
