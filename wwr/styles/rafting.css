@@ -15,7 +15,7 @@
 }
 
 body {
-    font-family: var(--body-font);
+    /* font-family: var(--/body-font); */
     color: var(--accent1-color);
 }
 
@@ -31,7 +31,7 @@ section .adventures,
 h1,
 h2,
 h3 {
-    font-family: var(--heading-font);
+    /* font-family: var(--heading-font); */
     color: var(--primary-color);
 }
 
@@ -228,11 +228,6 @@ h1 {
 
 /* CONTACT FORM */
 
-.contact-form form {
-    max-width: 650px;
-    margin: 0 auto;
-}
-
 .contact-form h2 {
     text-align: center;
     margin-bottom: 10px;
@@ -274,11 +269,8 @@ h1 {
     border: 1px solid ac;
     border-radius: 6px;
     background-color: var(--accent2-color);
-    font-family: var(--body-font);
     font-size: 15px;
 }
-
-/* TEXTAREA */
 
 .contact-form textarea {
     display: block;
@@ -288,7 +280,7 @@ h1 {
     border: 1px solid;
     border-radius: 6px;
     background-color: var(--accent2-color);
-    font-family: var(--body-font);
+    /* font-family: var(--body-font); */
     font-size: 15px;
     resize: none;
 }
@@ -324,6 +316,10 @@ h1 {
     font-weight: normal;
     margin: 12px 0;
     cursor: pointer;
+}
+
+iframe {
+    border: 0;
 }
 
 .contact-form input[type="radio"] {
@@ -366,7 +362,7 @@ h1 {
     border-radius: 6px;
     background-color: var(--primary-color);
     color: var(--accent2-color);
-    font-family: var(--body-font);
+    /* font-family: var(--body-font); */
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
