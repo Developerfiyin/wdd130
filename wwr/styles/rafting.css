@@ -335,7 +335,21 @@ iframe {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 20px 0;
+}
+
+/* CONTACT PAGE UNIQUE DESIGN */
+
+.contact-title {
+    position: static;
+    width: 100%;
+    background-color: var(--accent1-color);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    font-size: 36px;
+    opacity: 1;
+    border-bottom: 5px solid var(--primary-color);
+
 }
 
 .contact-form input[type="checkbox"] {
