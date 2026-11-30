@@ -295,6 +295,63 @@ h1 {
 
 /* RADIO BUTTONS */
 
+/* CONTACT PAGE UNIQUE DESIGN */
+
+.contact-title {
+    position: static;
+    width: 100%;
+    background-color: var(--accent1-color);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    font-size: 36px;
+    opacity: 1;
+    border-bottom: 5px solid var(--primary-color);
+}
+
+.company-info {
+    background-color: white;
+    border-left: 6px solid var(--primary-color);
+    padding: 35px;
+    margin: 30px 0;
+}
+
+.employees {
+    background-color: #f0f5f7;
+    padding: 40px;
+    margin: 30px 0;
+    text-align: center;
+}
+
+.employee-gallery figure {
+    background-color: white;
+    border: 1px solid #d5e0e5;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.employee-gallery figure:hover {
+    transform: translateY(-5px);
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: #f0f5f7;
+    border: 2px solid #d5e0e5;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+    color: var(--accent1-color);
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 15px;
+}
+
 .contact-form fieldset {
     border: 1px solid var(--accent2-color);
     border-radius: 6px;
