@@ -320,6 +320,7 @@ h1 {
 
 iframe {
     border: 0;
+    width: 100%;
 }
 
 .contact-form input[type="radio"] {
