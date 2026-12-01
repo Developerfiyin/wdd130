@@ -79,7 +79,8 @@ header nav a:hover {
 
 .hero {
     position: relative;
-    height: 500px;
+
+    height: 415px;
     width: auto;
 }
 
@@ -92,7 +93,7 @@ header nav a:hover {
 
 .hero h1 {
     position: absolute;
-    top: 30px;
+    top: 5px;
     width: 100%;
     text-align: center;
     color: var(--accent2-color);
@@ -412,8 +413,8 @@ footer {
     background-color: var(--primary-color);
     color: var(--accent2-color);
     text-align: center;
-    justify-content: center;
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
     align-items: center;
     border-top: 4px solid var(--primary-color);
 }
