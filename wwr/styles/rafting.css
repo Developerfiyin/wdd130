@@ -217,7 +217,7 @@ h1 {
     gap: 5px;
 }
 
-/* CONTACT FORM SECTION */
+/* CONTACT FORM SECTION 
 
 .contact-form {
     max-width: 1200px;
@@ -228,9 +228,7 @@ h1 {
     border-radius: 1px;
 }
 
-/* CONTACT FORM */
-
-.contact-form h2 {
+CONTACT FORM .contact-form h2 {
     text-align: center;
     margin-bottom: 10px;
     font-size: 28px;
@@ -241,8 +239,6 @@ h1 {
     margin-bottom: 30px;
 }
 
-/* FORM LAYOUT */
-
 .contact-form form {
     max-width: 650px;
     margin: 0 auto;
@@ -252,7 +248,7 @@ h1 {
     margin-bottom: 22px;
 }
 
-/* LABELS */
+/* LABELS 
 
 .contact-form label {
     display: block;
@@ -261,7 +257,7 @@ h1 {
     color: var(--accent1-color);
 }
 
-/* TEXT AND EMAIL INPUTS */
+/* TEXT AND EMAIL INPUTS 
 
 .contact-form input[type="text"],
 .contact-form input[type="email"] {
@@ -282,12 +278,12 @@ h1 {
     border: 1px solid;
     border-radius: 6px;
     background-color: var(--accent2-color);
-    /* font-family: var(--body-font); */
-    font-size: 15px;
-    resize: none;
+    /* font-family: var(--body-font); 
+font-size: 15px;
+resize: none;
 }
 
-/* INPUT FOCUS */
+/* INPUT FOCUS 
 
 .contact-form input:focus,
 .contact-form textarea:focus {
@@ -295,7 +291,7 @@ h1 {
     border-color: var(--primary-color);
 }
 
-/* RADIO BUTTONS */
+/* RADIO BUTTONS 
 
 .contact-form fieldset {
     border: 1px solid var(--accent2-color);
@@ -332,7 +328,7 @@ iframe {
     cursor: pointer;
 }
 
-/* NEWSLETTER CHECKBOX */
+/* NEWSLETTER CHECKBOX 
 
 .contact-form .newsletter {
     display: flex;
@@ -340,7 +336,7 @@ iframe {
     gap: 10px;
 }
 
-/* CONTACT PAGE UNIQUE DESIGN */
+/* CONTACT PAGE UNIQUE DESIGN 
 
 .contact-title {
     position: static;
@@ -368,7 +364,7 @@ iframe {
     cursor: pointer;
 }
 
-/* SUBMIT BUTTON */
+/* SUBMIT BUTTON 
 
 .contact-form button {
     display: block;
@@ -379,7 +375,7 @@ iframe {
     border-radius: 6px;
     background-color: var(--primary-color);
     color: var(--accent2-color);
-    /* font-family: var(--body-font); */
+    /* font-family: var(--body-font); 
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
