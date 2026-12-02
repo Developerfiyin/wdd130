@@ -136,7 +136,7 @@ h1 {
 /* COMPANY INFORMATION */
 .company-info {
     text-align: center;
-    background-color: white;
+    background-color: var(--accent2-color);
     padding: 5px 10px 20px;
     margin: 0;
 }
