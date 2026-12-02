@@ -15,7 +15,6 @@
 }
 
 body {
-    /* font-family: var(--/body-font); */
     color: var(--accent1-color);
 }
 
@@ -146,7 +145,7 @@ h1 {
     width: 100%;
     padding: 0;
     margin: 0 0 5px;
-    background-color: transparent;
+    background-color: var(--accent2-color);
     color: var(--accent1-color);
     opacity: 1;
     font-family: Arial, sans-serif;
