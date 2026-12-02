@@ -33,6 +33,12 @@ h2,
 h3 {
     /* font-family: var(--heading-font); */
     color: var(--primary-color);
+    text-align: center;
+}
+
+.team-intro {
+    text-align: center;
+    padding: 10px;
 }
 
 header {
