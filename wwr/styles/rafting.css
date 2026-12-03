@@ -129,6 +129,8 @@ h1 {
 .hero article img {
     float: right;
     width: 180px;
+    height: 246px;
+    align-items: center;
     margin: 0 0 8px 12px;
 }
 
