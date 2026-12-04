@@ -918,7 +918,7 @@ footer {
 }
 
 .home-newsletter input:focus::placeholder {
-    color: var(--primary-color);
+    color: var(--accent1-color);
 }
 
 .home-newsletter button {
