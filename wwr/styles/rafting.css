@@ -647,29 +647,21 @@ footer {
     }
 }
 
-/* HOME STYLING  */
 /* ==========================================
-   HOME PAGE
-/* =========================
    HOME HEADER
 ========================= */
 .home-header {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 10px 25px;
-    min-height: 65px;
     display: grid;
-    grid-template-columns: 100px 1fr;
+    grid-template-columns: 150px 1fr;
     align-items: center;
     background-color: var(--primary-color);
-    border: none;
+    padding: 15px 40px;
 }
 
 .home-header img {
-    width: 65px;
-    height: 55px;
-    object-fit: contain;
+    height: auto;
+    border-radius: 10px;
+    width: 120px;
 }
 
 .home-header nav {
@@ -767,7 +759,7 @@ footer {
     margin: 0 auto;
     padding: 60px 30px;
     display: grid;
-    grid-template- columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
     background-color: var(--accent2-color);
 }
@@ -896,9 +888,6 @@ footer {
     color: var(--accent2-color);
 }
 
-/* =========================
-   NEWSLETTER
-========================= */
 .home-newsletter {
     width: 100%;
     max-width: 1200px;
@@ -968,19 +957,6 @@ footer {
 /* ====
    FOOTER
 ========================= */
-.home-footer {
-    width: 100%;
-    max-width: 1200px;
-    min-height: 90px;
-    margin: 40px auto 0;
-    padding: 20px 40px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    background-color: var(--primary-color);
-    color: var(--accent2-color);
-}
 
 .home-footer p {
     font-size: 16px;
@@ -1301,7 +1277,7 @@ footer {
 .trip-comparison td {
     padding: 18px;
     text-align: left;
-    border: 1px solid var(--accent2-color);
+    border: 1px solid var(--accent1-color);
 }
 
 .trip-comparison thead {
