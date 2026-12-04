@@ -905,9 +905,20 @@ footer {
 .home-newsletter input {
     width: 100%;
     padding: 12px;
+    color: var(--primary-color);
     border: 1px solid var(--accent1-color);
     border-radius: 4px;
     font: inherit;
+}
+
+.home-newsletter input::placeholder {
+    color: var(--accent1-color);
+    font-style: italic;
+    font-size: 14px;
+}
+
+.home-newsletter input:focus::placeholder {
+    color: var(--primary-color);
 }
 
 .home-newsletter button {
@@ -926,7 +937,7 @@ footer {
     color: var(--accent2-color);
 }
 
-/* =========================
+/* ====
    FOOTER
 ========================= */
 .home-footer {
