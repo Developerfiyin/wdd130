@@ -701,7 +701,7 @@ footer {
     overflow: hidden;
     padding: 0;
     border-radius: 0;
-    background-color: var(--accent1-color);
+    background-color: var(--primary-color);
 }
 
 .home-hero > img {
@@ -726,8 +726,8 @@ footer {
     width: 100%;
     padding: 10px;
     margin: 0 0 15px;
-    background: transparent;
-    color: var(--accent1-color);
+    background: var(--primary-color);
+    color: var(--accent2-color);
     font-size: 38px;
     text-transform: uppercase;
     opacity: 1;
@@ -738,6 +738,7 @@ footer {
     margin: 10px;
     font-size: 18px;
     text-shadow: 1px 1px 4px var(--accent1-color);
+    color: var(--accent1-color);
 }
 
 .hero-button {
@@ -745,14 +746,14 @@ footer {
     padding: 12px 25px;
     margin-top: 10px;
     background-color: var(--primary-color);
-    color: var(--accent1-color);
+    color: var(--accent-2-color);
     text-decoration: none;
     border-radius: 3px;
     font-weight: bold;
 }
 
 .hero-button:hover {
-    background-color: var(--accent2-color);
+    background-color: var(--accent1-color);
 }
 
 /* ADVENTURE CATEGORIES */
@@ -771,7 +772,7 @@ footer {
 .adventure-card {
     width: 100%;
     text-align: center;
-    background: transparent;
+    background: var(--accent2-color);
 }
 
 .adventure-card img {
@@ -839,7 +840,7 @@ footer {
 }
 
 .home-promo .promo-content p {
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.7;
     margin-bottom: 20px;
 }
@@ -854,7 +855,8 @@ footer {
 }
 
 .promo-button:hover {
-    background-color: var(--accent2-color);
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
 }
 
 /* FOOTER */
@@ -873,17 +875,20 @@ footer {
 }
 
 .home-footer p {
-    font-size: 13px;
+    font-size: 16px;
 }
 
 .home-footer > a {
     color: var(--accent2-color);
     text-decoration: none;
-    font-size: 13px;
+    font-size: 16px;
 }
 
 .home-footer > a:hover {
-    text-decoration: underline;
+    text-decoration: none;
+    background: var(--accent1-color);
+    padding: 2px;
+
 }
 
 .home-footer .socialmedia {
