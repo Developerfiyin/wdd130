@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enjoy exciting white water rafting, camping, and outdoor adventures with Wild Water Rafting.">
+    <meta name="description" content="Enjoy exciting white water rafting, camping, and outdoor adventures with Wild Water Rafting. Explore our trips and create unforgettable memories.">
     <meta name="author" content="Taiwo Peace Fiyinfoluwa">
     <title>Home | Wild Water Rafting</title>
     <link rel="stylesheet" href="styles/rafting.css">
@@ -18,65 +18,114 @@
             <img src="images/logo.jpg" alt="Wild Water Rafting logo">
         </a>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
-            <a href="about.html">Page 2</a>
-            <a href="site-plan.html">Site Plan</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <main>
+    <main class="home-main">
 
         <!-- HERO SECTION -->
-        <section class="home-hero">
-            <img src="images/rafting.jpg" alt="People enjoying white water rafting">
+        <section class="home-hero" aria-labelledby="hero-heading">
+
+            <img class="home-hero-image" src="images/rafting.jpg" alt="People enjoying an exciting white water rafting adventure">
 
             <div class="hero-content">
-                <h1>Have an Adventure</h1>
-                <p>Make Memories with Dry Oar</p>
+                <h1 id="hero-heading">Have an Adventure</h1>
+                <p>Make Memories with Wild Water Rafting</p>
                 <a href="trips.html" class="hero-button">Book Now</a>
             </div>
+
         </section>
 
         <!-- ADVENTURE CATEGORIES -->
-        <section class="home-adventures">
+        <section class="home-adventures" aria-labelledby="adventures-heading">
 
-            <div class="adventure-card">
-                <img src="images/white_rafting.jpg" alt="Beautiful river surrounded by forest">
-                <!-- <div class="adventure-icon">♣</div> -->
-                <h2>Rivers</h2>
+            <h2 id="adventures-heading">Explore Our Adventures</h2>
+
+            <div class="home-adventures-grid">
+
+                <article class="adventure-card">
+                    <img src="images/white_rafting.jpg" alt="Beautiful river surrounded by forest">
+                    <h3>Rivers</h3>
+                    <p>
+                        Discover beautiful rivers and enjoy peaceful scenery
+                        while experiencing the excitement of outdoor adventures.
+                    </p>
+                </article>
+
+                <article class="adventure-card">
+                    <img src="images/rafting-01.webp" alt="Outdoor camping and mountain scenery">
+                    <h3>Camping</h3>
+                    <p>
+                        Escape everyday routines, reconnect with nature,
+                        and create lasting memories with friends and family.
+                    </p>
+                </article>
+
+                <article class="adventure-card">
+                    <img src="images/raft.jpg" alt="Raft navigating exciting white water rapids">
+                    <h3>Rapids</h3>
+                    <p>
+                        Experience the thrill of white water rafting
+                        and discover exciting adventures on the river.
+                    </p>
+                </article>
+
             </div>
 
-            <div class="adventure-card">
-                <img src="images/rafting-01.webp" alt="Camping beside mountains">
-                <!-- <div class="adventure-icon">♨</div> -->
-                <h2>Camping</h2>
-            </div>
-
-            <div class="adventure-card">
-                <img src="images/raft.jpg" alt="Raft navigating exciting rapids">
-                <!-- <div class="adventure-icon">⚒</div> -->
-                <h2>Rapids</h2>
-            </div>
+            <a href="trips.html" class="adventure-cta">Explore Our Trips</a>
 
         </section>
 
         <!-- PROMOTIONAL SECTION -->
-        <section class="home-promo">
+        <section class="home-promo" aria-labelledby="promo-heading">
 
             <img src="images/mullard.jpg" alt="Beautiful mountain scenery and outdoor adventure">
 
             <div class="promo-content">
-                <h2>More Than Just The Thrill</h2>
+                <h2 id="promo-heading">More Than Just the Thrill</h2>
+
                 <p>
-                    Enjoy the breathtaking scenery. From valleys, meadows, canyons,
-                    and high peaks, it's way more than just the rapids.
+                    Enjoy the breathtaking scenery. From valleys, meadows,
+                    canyons, and high peaks, it's way more than just the rapids.
                     It's a great way to get away from it all and relax
                     amongst all the beauty of the great outdoors.
                 </p>
+
                 <a href="trips.html" class="promo-button">Join Us</a>
             </div>
+
+        </section>
+
+        <!-- NEWSLETTER SIGNUP -->
+        <section class="home-newsletter" aria-labelledby="newsletter-heading">
+
+            <h2 id="newsletter-heading">Stay Connected</h2>
+
+            <p>
+                Sign up for our newsletter to receive updates about our
+                rafting adventures, outdoor experiences, and exciting trips.
+            </p>
+
+            <form class="newsletter-form" action="#" method="get">
+
+                <div class="newsletter-field">
+                    <label for="newsletter-name">Your Name</label>
+                    <input type="text" id="newsletter-name" name="newsletter-name" autocomplete="name" required>
+                </div>
+
+                <div class="newsletter-field">
+                    <label for="newsletter-email">Your Email Address</label>
+                    <input type="email" id="newsletter-email" name="newsletter-email" autocomplete="email" required>
+                </div>
+
+                <button type="submit">Sign Up for Our Newsletter</button>
+
+            </form>
 
         </section>
 
@@ -85,23 +134,30 @@
     <!-- FOOTER -->
     <footer class="home-footer">
 
-        <p> &copy; 2026 Wild Water Rafting Site &ndash; 2026 - Taiwo Peace Fiyinfoluwa</p>
+        <p>
+            &copy; 2026 Wild Water Rafting Site –
+            Taiwo Peace Fiyinfoluwa
+        </p>
 
-        <a href="site-plan.html">Site Plan</a>
-        <a href="contact.html">Contact Us</a>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="site-plan.html">Site Plan</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
 
-        <nav class="socialmedia">
+        <nav class="socialmedia" aria-label="Social media links">
+
             <a href="https://www.facebook.com/" aria-label="Facebook">
                 <img src="images/facebook_icon.jpg" alt="Facebook">
             </a>
 
-            <a href="https://www.linkedin.com/" aria-label="Linkedin">
-                <img src="images/linkdein.jpg" alt=" Linkedin">
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn">
+                <img src="images/linkdein.jpg" alt="LinkedIn">
             </a>
 
-            <a href="https://www.tiktok.com/" aria-label="Tiktok">
-                <img src="images/tiktok.svg" alt="Tiktok">
+            <a href="https://www.tiktok.com/" aria-label="TikTok">
+                <img src="images/tiktok.svg" alt="TikTok">
             </a>
+
         </nav>
 
     </footer>
