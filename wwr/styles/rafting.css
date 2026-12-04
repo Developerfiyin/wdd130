@@ -379,7 +379,6 @@ h1 {
 }
 
 /* EMPLOYEE PROFILES */
-/* EMPLOYEE PROFILES */
 
 .employee-gallery {
     display: grid;
@@ -651,7 +650,6 @@ footer {
 /* HOME STYLING  */
 /* ==========================================
    HOME PAGE
-========================================== */
 /* =========================
    HOME HEADER
 ========================= */
@@ -762,9 +760,6 @@ footer {
 }
 
 /* =========================
-   ADVENTURE CATEGORIES
-========================= */
-/* ADVENTURE CATEGORIES */
 /* ADVENTURE CATEGORIES */
 .home-adventures {
     width: 100%;
@@ -772,7 +767,7 @@ footer {
     margin: 0 auto;
     padding: 60px 30px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template- columns: repeat(3, 1fr);
     gap: 30px;
     background-color: var(--accent2-color);
 }
@@ -1165,8 +1160,8 @@ footer {
     align-items: center;
     text-align: center;
     padding: 20px;
-    color: white;
-    background: rgba(0, 0, 0, 0.35);
+    color: var(--accent2-color);
+    background: var(--accent1-color);
 }
 
 .trips-hero-content h1 {
@@ -1230,7 +1225,7 @@ footer {
     display: flex;
     flex-direction: column;
     background-color: var(--accent2-color);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 12px var(--accent1-color);
     border-radius: 6px;
     overflow: hidden;
 }
@@ -1306,16 +1301,12 @@ footer {
 .trip-comparison td {
     padding: 18px;
     text-align: left;
-    border: 1px solid #ccc;
+    border: 1px solid var(--accent2-color);
 }
 
 .trip-comparison thead {
     background-color: var(--primary-color);
     color: var(--accent2-color);
-}
-
-.trip-comparison tbody tr:nth-child(even) {
-    background-color: #f0f0f0;
 }
 
 /* FINAL CTA */
