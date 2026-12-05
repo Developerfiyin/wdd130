@@ -221,12 +221,6 @@ h1 {
     cursor: pointer;
 }
 
-.contact-form input[type="radio"] {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--accent2-color);
-}
-
 /* MESSAGE BOX */
 .message-group {
     align-items: start;
@@ -254,12 +248,6 @@ h1 {
     align-items: center;
     gap: 8px;
     margin: 8px 0;
-}
-
-.contact-form input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--accent2-color);
 }
 
 .newsletter label {
@@ -378,23 +366,6 @@ iframe {
     width: 100%;
 }
 
-.contact-form input[type="radio"] {
-    accent-color: var(--primary-color);
-    width: 17px;
-    height: 17px;
-    cursor: pointer;
-}
-
-@media screen and (max-width: 480px) {
-    .contact-form {
-        padding: 20px;
-    }
-
-    .contact-form h2 {
-        font-size: 23px;
-    }
-}
-
 /* ---------- Sections and footer ---------- */
 section {
     background-color: var(--accent2-color);
@@ -406,9 +377,6 @@ section {
     margin: 0 2px;
 }
 
-/* ==========================================
-   HOME HEADER
-========================= */
 .home-header {
     display: grid;
     grid-template-columns: 150px 1fr;
