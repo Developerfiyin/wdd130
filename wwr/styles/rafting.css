@@ -754,22 +754,13 @@ footer {
 /* =========================
 /* ADVENTURE CATEGORIES */
 .home-adventures {
-    /* width: 100%;
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 60px 30px;
     display: grid;
-    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    background-color: var(--accent2-color); */
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 60px 40px;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-    justify-items: stretch;
     background-color: var(--accent2-color);
 }
 
@@ -779,13 +770,12 @@ footer {
 }
 
 .adventure-card img {
-    /* width: 100%;
+    width: 100%;
     height: 250px;
     object-fit: cover;
     display: block;
     border: 5px solid var(--primary-color);
-    box-shadow: 0 2px 6px var(--accent1-color); */
-
+    box-shadow: 0 2px 6px var(--accent1-color);
 }
 
 .adventure-card h2 {
