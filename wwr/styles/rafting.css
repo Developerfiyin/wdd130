@@ -56,32 +56,6 @@ header img {
 
 }
 
-nav {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 30px;
-    cursor: pointer;
-}
-
-nav a {
-    color: var(--accent2-color);
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 15px;
-}
-
-header nav a {
-    color: var(--accent2-color);
-    font-weight: bold;
-    margin-right: 12px;
-}
-
-header nav a:hover {
-    color: var(--accent2-color);
-    background-color: var(--accent1-color);
-}
-
 .hero {
     position: relative;
     height: 420px;
@@ -94,16 +68,6 @@ header nav a:hover {
     height: 400px;
     object-fit: cover;
 }
-
-/* .hero h1 {
-    position: absolute;
-    top: 6px;
-    width: 100%;
-    text-align: center;
-    color: var(--accent2-color);
-    background-color: var(--primary-color);
-    padding: 15px;
-} */
 
 h1 {
     position: absolute;
@@ -1085,24 +1049,6 @@ footer {
     object-fit: contain;
 }
 
-.trips-header nav {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-
-}
-
-.trips-header nav a {
-    color: var(--accent2-color);
-    text-decoration: none;
-    padding: 12px 20px;
-}
-
-.trips-header nav a:hover {
-    background-color: var(--accent2-color);
-    color: var(--accent1-color);
-}
-
 /* HERO */
 
 .trips-hero {
@@ -1327,46 +1273,4 @@ footer {
     width: 38px;
     height: 38px;
     object-fit: contain;
-}
-
-/* RESPONSIVE */
-
-@media screen and (max-width: 900px) {
-    .trip-cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media screen and (max-width: 600px) {
-    .trips-header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-    }
-
-    .trips-header nav {
-        flex-wrap: wrap;
-    }
-
-    .trips-hero {
-        height: 350px;
-    }
-
-    .trip-cards {
-        grid-template-columns: 1fr;
-        padding: 20px;
-    }
-
-    .trip-comparison {
-        padding: 15px;
-    }
-
-    .trip-comparison th,
-    .trip-comparison td {
-        padding: 12px;
-    }
-
-    .trips-footer {
-        flex-direction: column;
-        text-align: center;
-    }
 }
