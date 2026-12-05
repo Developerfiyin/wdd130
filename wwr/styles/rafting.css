@@ -672,8 +672,7 @@ section {
     color: var(--accent2-color);
 }
 
-/* ====
-   FOOTER
+/* ==== FOOTER
 ========================= */
 
 .home-footer p {
@@ -706,24 +705,6 @@ section {
 /* =========================
    TRIPS PAGE
 ========================= */
-
-.trips-header {
-    width: 100%;
-
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 10px 25px;
-    display: grid;
-    grid-template-columns: 100px 1fr;
-    align-items: center;
-    background-color: var(--primary-color);
-}
-
-.trips-header img {
-    width: 65px;
-    height: 55px;
-    object-fit: contain;
-}
 
 /* HERO */
 
