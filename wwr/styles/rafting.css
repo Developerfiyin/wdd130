@@ -95,7 +95,7 @@ header nav a:hover {
     object-fit: cover;
 }
 
-.hero h1 {
+/* .hero h1 {
     position: absolute;
     top: 6px;
     width: 100%;
@@ -103,7 +103,7 @@ header nav a:hover {
     color: var(--accent2-color);
     background-color: var(--primary-color);
     padding: 15px;
-}
+} */
 
 h1 {
     position: absolute;
