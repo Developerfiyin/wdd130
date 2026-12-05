@@ -1,9 +1,7 @@
 :root {
     --primary-color: #0b5d7a;
     --accent1-color: #1b2a34;
-
     --accent2-color: #e8f4f8;
-
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: "Trebuchet MS", Verdana, sans-serif;
 }
@@ -31,7 +29,6 @@ section .adventures,
 h1,
 h2,
 h3 {
-
     color: var(--primary-color);
     text-align: center;
 }
@@ -47,14 +44,12 @@ header {
     align-items: center;
     background-color: var(--primary-color);
     padding: 15px 40px;
-
 }
 
 header img {
     height: auto;
     border-radius: 10px;
     width: 120px;
-
 }
 
 .hero {
@@ -151,7 +146,6 @@ h1 {
     max-width: 500px;
     margin: 0 auto;
     padding: 0;
-
     border: none;
     box-shadow: none;
 }
@@ -667,9 +661,8 @@ section {
 
 .home-footer .socialmedia {
     display: flex;
-
     align-items: center;
-    gap: 17px;
+    gap: 10px;
 }
 
 .home-footer .socialmedia img {
@@ -858,13 +851,4 @@ section {
 .trips-final-cta p {
     margin-bottom: 25px;
     line-height: 1.7;
-}
-
-.home-footer {
-    background-color: var(--primary-color);
-    color: var(--accent2-color);
-    padding: 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
