@@ -803,65 +803,6 @@ footer {
     justify-self: center;
 }
 
-/* .home-adventures {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 60px 30px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    background-color: var(--accent2-color);
-}
-
-.adventure-card {
-    width: 100%;
-    text-align: center;
-}
-
-.adventure-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    display: block;
-    border: 5px solid var(--primary-color);
-    box-shadow: 0 2px 6px var(--accent1-color);
-}
-
-.adventure-card h2 {
-    color: var(--accent1-color);
-    font-size: 22px;
-    margin: 15px 0;
-} */
-
-/* .home-adventures {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 100px 50px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 45px;
-    justify-items: center;
-    background-color: var(--accent2-color);
-}
-
-.adventure-card {
-    width: 100%;
-    text-align: center;
-    background: var(--accent2-color);
-}
-
-.adventure-card img {
-    width: 220px;
-    height: 220px;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto 12px;
-    border: 5px solid var(--primary-color);
-    box-shadow: 0 2px 6px var(--accent1-color);
-} */
-
 .adventure-card .adventure-icon {
     font-size: 32px;
     color: var(--primary-color);
@@ -1148,6 +1089,7 @@ footer {
     display: flex;
     justify-content: space-around;
     align-items: center;
+
 }
 
 .trips-header nav a {
