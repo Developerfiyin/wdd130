@@ -667,6 +667,7 @@ section {
 
 .home-footer .socialmedia {
     display: flex;
+
     align-items: center;
     gap: 10px;
 }
@@ -857,4 +858,13 @@ section {
 .trips-final-cta p {
     margin-bottom: 25px;
     line-height: 1.7;
+}
+
+.home-footer {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
