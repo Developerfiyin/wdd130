@@ -373,105 +373,6 @@ h1 {
     gap: 5px;
 }
 
-/* CONTACT FORM SECTION 
-
-.contact-form {
-    max-width: 1200px;
-    margin: 40px auto;
-    padding: 40px;
-    background-color: var(--accent2-color);
-    border: 1px solid var(--accent2-color);
-    border-radius: 1px;
-}
-
-CONTACT FORM .contact-form h2 {
-    text-align: center;
-    margin-bottom: 10px;
-    font-size: 28px;
-}
-
-.form-intro {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.contact-form form {
-    max-width: 650px;
-    margin: 0 auto;
-}
-
-.form-group {
-    margin-bottom: 22px;
-}
-
-/* LABELS 
-
-.contact-form label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
-    color: var(--accent1-color);
-}
-
-/* TEXT AND EMAIL INPUTS 
-
-.contact-form input[type="text"],
-.contact-form input[type="email"] {
-    display: block;
-    width: 100%;
-    padding: 14px;
-    border: 1px solid var(--accent1-color);
-    border-radius: 6px;
-    background-color: var(--accent2-color);
-    font-size: 15px;
-}
-
-.contact-form textarea {
-    display: block;
-    width: 100%;
-    min-height: 150px;
-    padding: 14px;
-    border: 1px solid;
-    border-radius: 6px;
-    background-color: var(--accent2-color);
-    /* font-family: var(--body-font); 
-font-size: 15px;
-resize: none;
-}
-
-/* INPUT FOCUS 
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    outline: 2px solid var(--primary-color);
-    border-color: var(--primary-color);
-}
-
-/* RADIO BUTTONS 
-
-.contact-form fieldset {
-    border: 1px solid var(--accent2-color);
-    border-radius: 6px;
-    padding: 20px;
-    margin-bottom: 22px;
-    background-color: var(--accent2-color);
-}
-
-.contact-form legend {
-    font-weight: bold;
-    color: var(--primary-color);
-    padding: 0 8px;
-}
-
-.contact-form fieldset label {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: normal;
-    margin: 12px 0;
-    cursor: pointer;
-}
-
 iframe {
     border: 0;
     width: 100%;
@@ -483,66 +384,6 @@ iframe {
     height: 17px;
     cursor: pointer;
 }
-
-/* NEWSLETTER CHECKBOX 
-
-.contact-form .newsletter {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-/* CONTACT PAGE UNIQUE DESIGN 
-
-.contact-title {
-    position: static;
-    width: 100%;
-    background-color: var(--accent1-color);
-    color: var(--accent2-color);
-    padding: 35px 20px;
-    text-align: center;
-    font-size: 36px;
-    opacity: 1;
-    border-bottom: 5px solid var(--primary-color);
-
-}
-
-.contact-form input[type="checkbox"] {
-    width: 18px;
-    height: 18px;
-    accent-color: var(--primary-color);
-    cursor: pointer;
-}
-
-.contact-form .newsletter label {
-    margin: 0;
-    font-weight: normal;
-    cursor: pointer;
-}
-
-/* SUBMIT BUTTON 
-
-.contact-form button {
-    display: block;
-    width: 100%;
-    padding: 15px;
-    margin-top: 25px;
-    border: none;
-    border-radius: 6px;
-    background-color: var(--primary-color);
-    color: var(--accent2-color);
-    /* font-family: var(--body-font); 
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-.contact-form button:hover {
-    background-color: var(--accent1-color);
-}
-
-/* MOBILE FORM */
 
 @media screen and (max-width: 480px) {
     .contact-form {
@@ -561,54 +402,8 @@ section {
     padding: 15px 40px;
 }
 
-footer {
-    background-color: var(--primary-color);
-    color: var(--accent2-color);
-    text-align: center;
-    display: grid;
-    grid-template-columns: auto auto;
-    align-items: center;
-    border-top: 4px solid var(--primary-color);
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
 .socialmedia img {
     margin: 0 2px;
-}
-
-@media screen and (max-width: 768px) {
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 20px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-    }
-
-    .history-content {
-        grid-template-columns: 1fr;
-    }
-
-    .adventure-gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media screen and (max-width: 480px) {
-    .adventure-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 20px;
-    }
 }
 
 /* ==========================================
@@ -941,99 +736,12 @@ footer {
 }
 
 /* =========================
-   RESPONSIVE DESIGN
-========================= */
-@media screen and (max-width: 768px) {
-    .home-header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 10px;
-    }
-
-    .home-header nav {
-        flex-wrap: wrap;
-    }
-
-    .home-hero {
-        height: 450px;
-    }
-
-    .home-hero .hero-content h1 {
-        font-size: 28px;
-    }
-
-    .home-adventures {
-        grid-template-columns: 1fr;
-        padding: 50px 20px;
-        gap: 35px;
-    }
-
-    .adventure-card img {
-        width: 200px;
-        height: 200px;
-    }
-
-    .home-promo {
-        flex-direction: column;
-        padding: 30px 20px;
-        gap: 20px;
-    }
-
-    .home-promo > img {
-        width: 100%;
-        height: 250px;
-    }
-
-    .home-promo .promo-content {
-        position: static;
-        width: 100%;
-    }
-
-    .home-footer {
-        flex-wrap: wrap;
-        justify-content: center;
-        margin-top: 30px;
-        text-align: center;
-    }
-}
-
-@media screen and (max-width: 480px) {
-    .home-header nav a {
-        padding: 8px 12px;
-        font-size: 16px;
-    }
-
-    .home-hero {
-        height: 350px;
-    }
-
-    .home-hero .hero-content h1 {
-        font-size: 22px;
-    }
-
-    .home-hero .hero-content p {
-        font-size: 14px;
-    }
-
-    .home-promo .promo-content {
-        padding: 20px;
-    }
-
-    .home-promo .promo-content h2 {
-        font-size: 20px;
-    }
-
-    .home-footer {
-        padding: 20px;
-    }
-}
-
-/* =========================
    TRIPS PAGE
 ========================= */
 
 .trips-header {
     width: 100%;
+
     max-width: 1200px;
     margin: 0 auto;
     padding: 10px 25px;
@@ -1241,36 +949,4 @@ footer {
 .trips-final-cta p {
     margin-bottom: 25px;
     line-height: 1.7;
-}
-
-/* FOOTER */
-
-.trips-footer {
-    max-width: 1200px;
-    margin: 40px auto 0;
-    padding: 25px 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    background-color: var(--primary-color);
-    color: var(--accent2-color);
-}
-
-.trips-footer a {
-    color: var(--accent2-color);
-    text-decoration: none;
-}
-
-.trips-footer .socialmedia {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.trips-footer .socialmedia img {
-    width: 38px;
-    height: 38px;
-    object-fit: contain;
 }
